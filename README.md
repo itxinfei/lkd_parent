@@ -236,4 +236,13 @@ Task已经遇到了瓶颈，不能满足同时处理大量售货机相关的定�
 
 consul的控制台地址： http://192.168.200.128:8500/
 
-mysql数据库的用户名与密码：root/root123  
+mysql数据库的用户名与密码：root/root123
+
+## 联系
+
+课程整理与练习代码，仅作参考；有疑问可以直接找我：
+
+- 邮箱：[747011882@qq.com](mailto:747011882@qq.com)
+- QQ：747011882 · QQ 群：[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)
+- 微信公众号：心飞为你飞
+- Gitee：[gitee.com/itxinfei](https://gitee.com/itxinfei) · GitHub：[github.com/itxinfei](https://github.com/itxinfei)
